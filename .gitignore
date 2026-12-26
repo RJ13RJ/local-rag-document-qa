@@ -1,0 +1,6 @@
+.rag/
+.venv/
+models/
+documents/uploads/
+__pycache__/
+*.py[cod]
