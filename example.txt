@@ -1,0 +1,3 @@
+RAG stands for retrieval-augmented generation. A RAG system first retrieves relevant passages from a document collection, then gives those passages to a language model as context for an answer. This can make answers more grounded in the supplied material and lets the document collection be updated without retraining the language model.
+
+A basic RAG pipeline has four steps: load documents, split them into chunks, create embeddings for the chunks, and retrieve the most relevant chunks for each question. The language model uses the retrieved chunks to draft an answer and should cite the sources it used.

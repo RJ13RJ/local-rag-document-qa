@@ -1,0 +1,2 @@
+{"question":"What does RAG stand for?","expected_source":"documents/example.txt"}
+{"question":"What are the four steps in a basic RAG pipeline?","expected_source":"documents/example.txt"}
